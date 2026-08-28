@@ -1,5 +1,9 @@
 # AI Interview Preparation Assistant with NLP-Based Answer Evaluation
 
+<p align="center">
+  <img src="AI%20Interview%20Preparation%20Assistant.png" alt="AI Interview Preparation Assistant" width="800">
+</p>
+
 ## Overview
 
 An AI/NLP interview-training platform that helps candidates practice HR and technical questions, evaluate answers, analyze performance, and track interview readiness through an interactive Streamlit dashboard.
